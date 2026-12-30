@@ -18,7 +18,7 @@ export default function Home() {
     <main>
       <header className="nav wrap">
         <a className="logo" href="#">POSITION<span>ME.</span></a>
-        <nav><a href="#about">About</a><a href="#curriculum">What You'll Learn</a><a href="#bonuses">Bonuses</a><a href="#resources">Resources</a></nav>
+        <nav aria-label="Main navigation"><a href="#about">About</a><a href="#curriculum">What You'll Learn</a><a href="#bonuses">Bonuses</a><a href="#resources">Resources</a><a href="#faqs">FAQs</a></nav>
         <a className="nav-cta" href="https://selar.com/9dt19i4zu3" target="_blank" rel="noreferrer">Enrol Now ↗</a>
       </header>
 
@@ -69,9 +69,22 @@ export default function Home() {
         <div className="bonus-grid">{bonuses.map((b,i)=><article className="bonus" key={b[0]}><span>BONUS 0{i+1}</span><div className="bonus-icon">{["✳","✦","▤"][i]}</div><h3>{b[0]}</h3><p>{b[1]}</p></article>)}</div>
       </section>
 
-      <section className="creator" id="creator"><div className="wrap creator-grid"><div className="creator-mark">PM<span>.</span></div><div><p className="eyebrow light">WHY POSITION ME EXISTS</p><h2>Your skills deserve<br/><em>to be seen.</em></h2><p className="light-copy">POSITION ME was created to help people become more intentional about how they present their skills, communicate their value and pursue opportunities. It's about learning, taking action and making your work visible.</p><a className="button light-button" href="https://selar.com/9dt19i4zu3" target="_blank" rel="noreferrer">Explore POSITION ME ↗</a></div></div></section>
+      <section className="creator" id="creator"><div className="wrap creator-grid"><div className="creator-mark">PM<span>.</span></div><div><p className="eyebrow light">MEET THE CREATOR</p><h2>Created with purpose<br/><em>by Jane Chinyere.</em></h2><p className="light-copy">POSITION ME grew from a simple belief: having a skill is not enough if people cannot clearly see, understand or recognise its value. Jane created this programme to help freelancers and job seekers become more intentional about their personal brand, communicate what they bring to the table and take practical steps towards opportunities.</p><a className="button light-button" href="mailto:janechinyere635@gmail.com">Get in touch ↗</a></div></div></section>
 
       <section className="resources section wrap" id="resources"><p className="kicker">04 / KEEP LEARNING</p><div className="bonus-head"><h2>Learn beyond<br/><em>the lessons.</em></h2><p>Explore practical demonstrations, helpful resources and learning updates as the POSITION ME resource library grows.</p></div><div className="resource-cards"><article><span>MEDIA</span><h3>Practical walkthroughs</h3><p>See ideas demonstrated through real tools and workflows.</p></article><article><span>RESOURCES</span><h3>Guides and learning notes</h3><p>Helpful materials to support your positioning journey.</p></article></div></section>
+
+      <section className="faqs section wrap" id="faqs">
+        <p className="kicker">05 / GOOD TO KNOW</p>
+        <div className="bonus-head"><h2>Questions before<br/><em>you get started?</em></h2><p>Here are a few helpful details about the POSITION ME learning experience. If something is not covered, contact the support team before enrolling.</p></div>
+        <div className="faq-list">
+          <details><summary>Who is POSITION ME for?</summary><p>It is designed for freelancers, job seekers and growing professionals who want to communicate their skills more clearly and position themselves for relevant opportunities.</p></details>
+          <details><summary>What will I learn?</summary><p>The programme begins with personal branding and positioning, then moves into LinkedIn profile optimisation, finding ideal clients, AI-powered content creation, pitching, building a personal website with ChatGPT, and creating CVs and cover letters.</p></details>
+          <details><summary>Is AI part of the programme?</summary><p>Yes. AI is included in practical lessons on content creation and building a personal website with ChatGPT. The focus is on using tools to support how you present your skills and work.</p></details>
+          <details><summary>What is included with the programme?</summary><p>The learning path includes the foundational section, six practical modules and three bonus resources: AI prompts for freelancers, a guide to seven AI platforms, and CV templates.</p></details>
+          <details><summary>How do I enrol?</summary><p>Use any Enrol Now button on this page to visit the POSITION ME checkout on Selar. Review the current price and purchase/access terms there before completing payment.</p></details>
+          <details><summary>Where can I get support?</summary><p>You can reach the support team by email or join the WhatsApp community using the links below.</p><p><a className="under-link" href="mailto:janechinyere635@gmail.com">Email support ↗</a> <a className="under-link" href="https://chat.whatsapp.com/CrKvrKIOkI19W3mBnW4XpX" target="_blank" rel="noreferrer">Join WhatsApp community ↗</a></p></details>
+        </div>
+      </section>
 
       <section className="final-cta"><div className="wrap"><p className="eyebrow light">YOUR NEXT STEP STARTS HERE</p><h2>Stop hiding your skills.<br/><em>Start positioning yourself.</em></h2><p>Take what you know, communicate your value and move towards the opportunities you want.</p><a className="button primary" href="https://selar.com/9dt19i4zu3" target="_blank" rel="noreferrer">Enrol in POSITION ME ↗</a></div></section>
 
